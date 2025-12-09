@@ -1,0 +1,8 @@
+../Core/Src/main.c:95:5:main	8	static
+../Core/Src/main.c:185:6:SystemClock_Config	88	static
+../Core/Src/main.c:227:13:MX_GPIO_Init	16	static
+../Core/Src/main.c:252:6:StartKontrolTask	24	static
+../Core/Src/main.c:285:6:StartKapiTask	16	static
+../Core/Src/main.c:308:6:StartPencereTask	16	static
+../Core/Src/main.c:332:6:HAL_TIM_PeriodElapsedCallback	16	static
+../Core/Src/main.c:350:6:Error_Handler	4	static,ignoring_inline_asm

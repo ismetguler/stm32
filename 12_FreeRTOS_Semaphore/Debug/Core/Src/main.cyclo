@@ -1,0 +1,7 @@
+../Core/Src/main.c:86:5:main	1
+../Core/Src/main.c:173:6:SystemClock_Config	3
+../Core/Src/main.c:215:13:MX_GPIO_Init	1
+../Core/Src/main.c:252:6:StartRadar	1
+../Core/Src/main.c:273:6:StartFuze	2
+../Core/Src/main.c:304:6:HAL_TIM_PeriodElapsedCallback	2
+../Core/Src/main.c:322:6:Error_Handler	1
